@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="row align-items-center gy-4 home-hero">
+  <div class="col-lg-6">
+    <span class="badge bg-success-subtle text-success-emphasis mb-2 text-uppercase small">
+      Educación ambiental
+    </span>
+    <h1 class="display-6 fw-bold mb-3">
+      ¿Por qué es importante cuidar el medio ambiente?
+    </h1>
+    <p class="lead text-muted mb-3">
+      El medio ambiente es la base de la vida. Protegerlo garantiza bienestar,
+      salud y recursos para las futuras generaciones.
+    </p>
+    <p class="mb-4">
+      En esta aplicación conocerás qué es un Sistema de Gestión Ambiental (SGA),
+      la importancia de pensar en las futuras generaciones y cómo aplicar
+      las 3 R en tu vida diaria.
+    </p>
+    <div class="d-flex flex-wrap gap-2">
+      <a href="/sistema-ambiental" class="btn btn-success px-4">
+        Conocer el SGA
+      </a>
+      <a href="/tres-r" class="btn btn-outline-success px-4">
+        Aprender las 3 R
+      </a>
+    </div>
+  </div>
+  <div class="col-lg-6 text-center">
+    <img src="https://nortempo.com/wp-content/uploads/2023/06/05_dia-del-medio-ambiente-768x401.jpg"
+         alt="Ilustración del cuidado del medio ambiente"
+         class="img-fluid rounded-4 shadow-sm hero-image">
+  </div>
+</div>
+
+{% endblock %}
+

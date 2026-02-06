@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2 class="fw-bold mb-4 text-center text-md-start">Las 3 R del cuidado ambiental</h2>
+
+<div class="row g-4 mb-4">
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm border-0 three-r-card reducir">
+      <div class="card-body">
+        <h5 class="card-title fw-bold">Reducir</h5>
+        <p class="card-text">
+          Consumir solo lo necesario, evitando el desperdicio de recursos como
+          agua, energía y materiales.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm border-0 three-r-card reutilizar">
+      <div class="card-body">
+        <h5 class="card-title fw-bold">Reutilizar</h5>
+        <p class="card-text">
+          Dar una segunda vida a los objetos antes de desecharlos, reparando,
+          adaptando o compartiendo lo que aún puede usarse.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card h-100 shadow-sm border-0 three-r-card reciclar">
+      <div class="card-body">
+        <h5 class="card-title fw-bold">Reciclar</h5>
+        <p class="card-text">
+          Separar correctamente los residuos para que puedan transformarse en
+          nuevos productos y reducir la cantidad de basura.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="text-center">
+  <img src="https://www.renovablesverdes.com/wp-content/uploads/2019/03/Importancia-de-las-3r.jpg"
+       alt="Importancia de las 3 R del reciclaje"
+       class="img-fluid rounded-4 shadow-sm section-image">
+</div>
+
+{% endblock %}

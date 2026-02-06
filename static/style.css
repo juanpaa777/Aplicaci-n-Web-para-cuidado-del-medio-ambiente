@@ -1,0 +1,82 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.navbar .navbar-brand {
+  letter-spacing: 0.03em;
+}
+
+.content-wrapper {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.content-wrapper:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 1.1rem 3rem rgba(0, 0, 0, 0.08);
+}
+
+.home-hero .hero-image,
+.section-image {
+  max-height: 340px;
+  object-fit: cover;
+}
+
+.breadcrumb {
+  --bs-breadcrumb-divider-color: #6c757d;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  color: #adb5bd;
+}
+
+.footer-main {
+  background: #0b3b23;
+  color: #f8f9fa;
+  padding: 1.5rem 0;
+}
+
+.footer-main p {
+  font-size: 0.85rem;
+}
+
+.info-pill {
+  background: #f3faf5;
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d3f0dd;
+}
+
+.three-r-card {
+  border-radius: 1.25rem;
+}
+
+.three-r-card.reducir {
+  border-top: 4px solid #0d6efd;
+}
+
+.three-r-card.reutilizar {
+  border-top: 4px solid #fd7e14;
+}
+
+.three-r-card.reciclar {
+  border-top: 4px solid #198754;
+}
+
+.three-r-card .card-title {
+  font-size: 1.05rem;
+}
+
+.three-r-card .card-text {
+  font-size: 0.95rem;
+}
+
+@media (max-width: 576px) {
+  .content-wrapper {
+    padding: 1.5rem !important;
+  }
+
+  .home-hero h1 {
+    font-size: 1.6rem;
+  }
+}
+
